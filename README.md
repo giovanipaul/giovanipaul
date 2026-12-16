@@ -1,7 +1,7 @@
 ## Giovani Paul
 
 CS senior at Farmingdale State College in New York, building security-focused software.
-Open to Summer 2027 internships and new-grad software / security engineering roles.
+Open to new-grad software / security engineering roles, available January 2027.
 
 ### Featured work
 
